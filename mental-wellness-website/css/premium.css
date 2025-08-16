@@ -1,0 +1,95 @@
+/* Premium Page Specific Styles */
+.premium-page {
+    padding-top: 100px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-bottom: 4rem;
+    text-align: center;
+}
+
+.intro-text {
+    margin-bottom: 3rem;
+}
+
+.subscription-tiers {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.tier-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    width: 300px;
+    border: 2px solid transparent;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.tier-card:hover {
+    transform: translateY(-5px);
+}
+
+.tier-card.recommended {
+    border-color: #56ab2f;
+}
+
+.price {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #56ab2f;
+    margin: 1rem 0;
+}
+
+.price span {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #6c757d;
+}
+
+.save-badge {
+    background: #56ab2f;
+    color: #fff;
+    padding: 0.3rem 0.7rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.features-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+    text-align: left;
+}
+
+.features-list li {
+    margin-bottom: 0.7rem;
+}
+
+/* Payment Form */
+.payment-form-section {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#payment-form input {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.card-details {
+    display: flex;
+    gap: 1rem;
+}
+
+.card-details div {
+    width: 50%;
+}

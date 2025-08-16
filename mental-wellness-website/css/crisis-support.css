@@ -1,0 +1,50 @@
+/* Crisis Support Page Specific Styles */
+.crisis-support-page {
+    padding-top: 100px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-bottom: 4rem;
+}
+
+.crisis-support-page h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #d9534f;
+}
+
+.intro-text {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+}
+
+.resource-list {
+    display: grid;
+    gap: 2rem;
+}
+
+.resource-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    border-left: 5px solid #d9534f;
+}
+
+.resource-card h3 {
+    margin-top: 0;
+    color: #d9534f;
+}
+
+.contact-info {
+    display: block;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 1rem 0;
+}
+
+.website-link {
+    text-decoration: none;
+    font-weight: bold;
+    color: #56ab2f;
+}

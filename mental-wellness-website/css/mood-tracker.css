@@ -1,0 +1,91 @@
+/* Mood Tracker Page Specific Styles */
+.mood-tracker-page {
+    padding-top: 100px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-bottom: 4rem;
+}
+
+.mood-input-section, .mood-history-section {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    margin-bottom: 2rem;
+}
+
+.mood-input-section h1, .mood-history-section h2 {
+    text-align: center;
+    color: #343a40;
+    margin-bottom: 2rem;
+}
+
+.mood-options {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 2rem;
+}
+
+.mood-option {
+    font-size: 3rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    filter: grayscale(100%);
+    opacity: 0.7;
+}
+
+.mood-option:hover {
+    transform: scale(1.2);
+    filter: grayscale(0);
+    opacity: 1;
+}
+
+.mood-option.selected {
+    filter: grayscale(0);
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+#mood-notes {
+    width: 100%;
+    height: 100px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    resize: vertical;
+    margin-bottom: 1.5rem;
+}
+
+#save-mood-btn {
+    display: block;
+    margin: 0 auto;
+    background: linear-gradient(to right, #a8e063, #56ab2f);
+    color: #fff;
+    border: none;
+}
+
+#mood-history-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 1.5rem;
+}
+
+.mood-entry {
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.mood-entry .mood {
+    font-size: 2rem;
+}
+
+.mood-entry .date {
+    font-size: 0.8rem;
+    color: #6c757d;
+    margin-top: 0.5rem;
+}

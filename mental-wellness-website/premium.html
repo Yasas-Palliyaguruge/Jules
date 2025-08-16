@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Subscription - Mental Wellness Sanctuary</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Sanctuary</a>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="mood-tracker.html">Mood Tracker</a></li>
+                <li><a href="therapists.html">Therapists</a></li>
+                <li><a href="meditate.html">Meditate</a></li>
+                <li><a href="forum.html">Community</a></li>
+                <li><a href="crisis-support.html" class="crisis-btn">Crisis Support</a></li>
+            </ul>
+            <a href="#" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main class="premium-page">
+        <h1>Unlock Your Full Potential with Sanctuary Premium</h1>
+        <p class="intro-text">Upgrade to Premium to get access to exclusive features, including advanced analytics, personalized meditation plans, and more.</p>
+
+        <div class="subscription-tiers">
+            <div class="tier-card">
+                <h2>Monthly</h2>
+                <p class="price">$10<span>/month</span></p>
+                <ul class="features-list">
+                    <li>Feature 1</li>
+                    <li>Feature 2</li>
+                    <li>Feature 3</li>
+                </ul>
+                <button class="cta-btn">Choose Monthly</button>
+            </div>
+            <div class="tier-card recommended">
+                <h2>Yearly</h2>
+                <p class="price">$100<span>/year</span></p>
+                <p class="save-badge">Save $20</p>
+                <ul class="features-list">
+                    <li>All Monthly Features</li>
+                    <li>Advanced Analytics</li>
+                    <li>Personalized Plans</li>
+                </ul>
+                <button class="cta-btn">Choose Yearly</button>
+            </div>
+        </div>
+
+        <section class="payment-form-section" style="display: none;">
+            <h2>Secure Payment</h2>
+            <form id="payment-form">
+                <label for="card-name">Name on Card</label>
+                <input type="text" id="card-name" required>
+
+                <label for="card-number">Card Number</label>
+                <input type="text" id="card-number" required>
+
+                <div class="card-details">
+                    <div>
+                        <label for="expiry-date">Expiry Date</label>
+                        <input type="text" id="expiry-date" placeholder="MM/YY" required>
+                    </div>
+                    <div>
+                        <label for="cvc">CVC</label>
+                        <input type="text" id="cvc" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="cta-btn">Subscribe Now</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mental Wellness Sanctuary. All rights reserved.</p>
+    </footer>
+
+    <script src="js/premium.js"></script>
+</body>
+</html>

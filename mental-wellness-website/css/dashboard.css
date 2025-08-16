@@ -1,0 +1,75 @@
+/* Dashboard Page Specific Styles */
+.dashboard-page {
+    padding-top: 100px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 4rem;
+}
+
+.dashboard-page h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.dashboard-widget {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+}
+
+.dashboard-widget h2 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    color: #343a40;
+}
+
+.mood-chart {
+    grid-area: mood-chart;
+}
+
+.recent-activity {
+    grid-area: recent-activity;
+}
+
+.quick-links {
+    grid-area: quick-links;
+}
+
+#activity-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#activity-list li {
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+#activity-list li:last-child {
+    border-bottom: none;
+}
+
+.quick-link {
+    display: block;
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #343a40;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    transition: background 0.3s ease;
+}
+
+.quick-link:hover {
+    background: #e9ecef;
+}

@@ -1,0 +1,58 @@
+/* Meditate Page Specific Styles */
+.meditate-page {
+    padding-top: 100px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-bottom: 4rem;
+}
+
+.meditation-section, .journal-section {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    margin-bottom: 2rem;
+}
+
+.meditation-section h2, .journal-section h2 {
+    text-align: center;
+    color: #343a40;
+    margin-bottom: 2rem;
+}
+
+.meditation-player {
+    text-align: center;
+}
+
+.meditation-player h3 {
+    margin-bottom: 1rem;
+    color: #56ab2f;
+}
+
+audio {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+#journal-editor {
+    margin-bottom: 1.5rem;
+}
+
+#journal-entry {
+    width: 100%;
+    height: 200px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+#save-journal-btn {
+    display: block;
+    margin: 0 auto;
+    background: linear-gradient(to right, #a8e063, #56ab2f);
+    color: #fff;
+    border: none;
+}

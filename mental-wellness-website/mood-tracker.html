@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Tracker - Mental Wellness Sanctuary</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mood-tracker.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Sanctuary</a>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="mood-tracker.html">Mood Tracker</a></li>
+                <li><a href="therapists.html">Therapists</a></li>
+                <li><a href="meditate.html">Meditate</a></li>
+                <li><a href="forum.html">Community</a></li>
+                <li><a href="crisis-support.html" class="crisis-btn">Crisis Support</a></li>
+            </ul>
+            <a href="#" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main class="mood-tracker-page">
+        <section class="mood-input-section">
+            <h1>How are you feeling today?</h1>
+            <div class="mood-options" role="radiogroup" aria-labelledby="mood-group-label">
+                <div id="mood-group-label" class="sr-only">Select your mood</div>
+                <div class="mood-option" data-mood="Happy" role="radio" aria-checked="false" tabindex="0" aria-label="Happy">😊</div>
+                <div class="mood-option" data-mood="Calm" role="radio" aria-checked="false" tabindex="0" aria-label="Calm">😌</div>
+                <div class="mood-option" data-mood="Okay" role="radio" aria-checked="false" tabindex="0" aria-label="Okay">😐</div>
+                <div class="mood-option" data-mood="Sad" role="radio" aria-checked="false" tabindex="0" aria-label="Sad">😢</div>
+                <div class="mood-option" data-mood="Anxious" role="radio" aria-checked="false" tabindex="0" aria-label="Anxious">😟</div>
+            </div>
+            <label for="mood-notes" class="sr-only">Notes about your mood</label>
+            <textarea id="mood-notes" placeholder="Add a note about your mood..."></textarea>
+            <button id="save-mood-btn" class="cta-btn">Save Mood</button>
+        </section>
+
+        <section class="mood-history-section">
+            <h2>Your Mood History</h2>
+            <div id="mood-history-container">
+                <!-- Mood history will be dynamically inserted here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mental Wellness Sanctuary. All rights reserved. | <a href="premium.html">Premium</a></p>
+    </footer>
+
+    <script src="js/mood-tracker.js"></script>
+</body>
+</html>

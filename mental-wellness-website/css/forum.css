@@ -1,0 +1,57 @@
+/* Forum Page Specific Styles */
+.forum-page {
+    padding-top: 100px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 4rem;
+}
+
+.forum-header {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+#new-post-btn {
+    border: none;
+}
+
+.forum-posts-list h2 {
+    text-align: center;
+    color: #343a40;
+    margin-bottom: 2rem;
+}
+
+.post-item {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post-item-title {
+    font-weight: bold;
+    color: #56ab2f;
+    text-decoration: none;
+}
+
+.post-item-meta {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.post-item-replies {
+    text-align: center;
+}
+
+.post-item-replies .count {
+    font-size: 1.2rem;
+    font-weight: bold;
+}

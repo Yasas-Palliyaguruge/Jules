@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find a Therapist - Mental Wellness Sanctuary</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/therapists.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Sanctuary</a>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="mood-tracker.html">Mood Tracker</a></li>
+                <li><a href="therapists.html">Therapists</a></li>
+                <li><a href="meditate.html">Meditate</a></li>
+                <li><a href="forum.html">Community</a></li>
+                <li><a href="crisis-support.html" class="crisis-btn">Crisis Support</a></li>
+            </ul>
+            <a href="#" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main class="therapist-directory-page">
+        <section class="search-and-filter-section">
+            <h1>Find the Right Therapist for You</h1>
+            <div class="search-bar">
+                <label for="search-input" class="sr-only">Search for a therapist</label>
+                <input type="text" id="search-input" placeholder="Search by name, specialty, or location...">
+                <button id="search-btn" class="cta-btn">Search</button>
+            </div>
+            <div class="filters">
+                <!-- Filter options will go here -->
+            </div>
+        </section>
+
+        <section class="therapist-list-section">
+            <div id="therapist-list-container" class="therapist-grid">
+                <!-- Therapist profiles will be dynamically inserted here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mental Wellness Sanctuary. All rights reserved. | <a href="premium.html">Premium</a></p>
+    </footer>
+
+    <script src="js/therapists.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meditation & Journaling - Mental Wellness Sanctuary</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/meditate.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Sanctuary</a>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="mood-tracker.html">Mood Tracker</a></li>
+                <li><a href="therapists.html">Therapists</a></li>
+                <li><a href="meditate.html">Meditate</a></li>
+                <li><a href="forum.html">Community</a></li>
+                <li><a href="crisis-support.html" class="crisis-btn">Crisis Support</a></li>
+            </ul>
+            <a href="#" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main class="meditate-page">
+        <section class="meditation-section">
+            <h2>Guided Meditations</h2>
+            <div class="meditation-player">
+                <h3>5-Minute Mindful Breathing</h3>
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </section>
+
+        <section class="journal-section">
+            <h2>Your Private Journal</h2>
+            <div id="journal-editor">
+                <!-- A simple textarea for now, can be replaced with a rich text editor later -->
+                <textarea id="journal-entry" placeholder="Write down your thoughts..."></textarea>
+            </div>
+            <button id="save-journal-btn" class="cta-btn">Save Entry</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mental Wellness Sanctuary. All rights reserved. | <a href="premium.html">Premium</a></p>
+    </footer>
+
+    <script src="js/meditate.js"></script>
+</body>
+</html>
